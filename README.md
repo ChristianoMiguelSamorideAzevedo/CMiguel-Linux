@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<h2 align="left">Hi, I'm Miguel 👋! An accountant who became a Systems Analyst 👨🏽‍💻, a Software Engineering Specialist 👨🏽‍💻, and a lifelong learner. Accounting is behind me, but I've never stopped solving problems. 🤖 Today, at 54, I'm betting on Technology as my tool for transformation. ✍️ I have a degree in Database Technology and am currently pursuing a Bachelor's degree in Information Systems at Impacta College. I believe in code as a syntax tool — to create solutions, 🤩 connect ideas, and improve people's lives.</h2>
+<h2 align="left">Hi, I'm Miguel 👋! An Accountant who became a Systems Analyst 👨🏽‍💻, a Software Full Developer  👨🏽‍💻, and a lifelong learner. Accounting is behind me, but I've never stopped solving problems. 🤖 Today, at 54, I'm betting on Technology as my tool for transformation. ✍️ I have a degree in Systems Analysis and Development, Database Technology and am currently pursuing a Bachelor's degree in Information Systems at Impacta College. I believe in code as a syntax tool — to create solutions, 🤩 connect ideas, and improve people's lives.</h2>
 
 ###
 
@@ -98,7 +96,7 @@
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
   </a>
   <a href="[miguelsamzevedo](https://www.instagram.com/miguelsamzevedo/)" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+    <img src="Systems Analysis and Development" height="35" alt="instagram logo"  />
   </a>
   <a href="miguelsamzevedo" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
